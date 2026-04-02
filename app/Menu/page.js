@@ -3,14 +3,14 @@ import { IoMdArrowForward } from "react-icons/io";
 
 const Menupage = () => {
   return (
-    <header className="w-full sticky top-0 z-50">
-      <div className="max-w-[1800PX] mx-auto flex items-center justify-between  px-6">
+    <header className="w-full sticky top-0 z-100">
+      <div className="flex items-center justify-between px-20 py-1.5">
         {/* LOGO */}
         <div className="logo w-[125px] ">
           <img
             src="/images/google.png"
             alt="logo"
-            className=" object-contain"
+            className=""
           />
         </div>
 
@@ -26,7 +26,7 @@ const Menupage = () => {
         </nav>
 
         {/* TIME-BUTTON */}
-        <div>
+        <div className="py-1.5">
           <button className="bg-text text-white px-5 py-2.5 rounded-lg font-medium transition  flex items-center gap-2">
             Schedule A Meeting
             <IoMdArrowForward />
