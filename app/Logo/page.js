@@ -18,7 +18,7 @@ const Logopage = () => {
           <img 
             src="/images/beyondo.png" 
             alt="Beyondo" 
-            className="bg-white md:px-8 px-18 py-7 h-28 sm:h-30 w-full sm:w-78 rounded-xl"
+            className="bg-white md:px-8 px-18 py-8 h-28 sm:h-30 w-full sm:w-78 rounded-xl"
           />
           <img 
             src="/images/hostfully.png" 
