@@ -23,32 +23,32 @@ const Logopage = () => {
           <img 
             src="/images/hostfully.png" 
             alt="Hostfully" 
-            className="bg-white md:px-8 px-18 py-6 h-28 sm:h-30 w-full sm:w-78 rounded-xl"
+            className="bg-white md:px-8 px-18 py-7 h-28 sm:h-30 w-full sm:w-78 rounded-xl"
           />
           <img 
             src="/images/guesty.png" 
             alt="Guesty" 
-            className="bg-white md:px-8 px-18 py-6 h-28 sm:h-30 w-full sm:w-78 rounded-xl"
+            className="bg-white md:px-8 px-18 py-5 h-28 sm:h-30 w-full sm:w-78 rounded-xl"
           />
           <img 
             src="/images/Lodgify.png" 
             alt="Lodgify" 
-            className="bg-white md:px-8 px-18 py-6 h-28 sm:h-30 w-full sm:w-78 rounded-xl"
+            className="bg-white md:px-8 px-18 py-7 h-28 sm:h-30 w-full sm:w-78 rounded-xl"
           />
           <img 
             src="/images/hostfully.png" 
             alt="Hostfully" 
-            className="bg-white md:px-8 px-18 py-6 h-28 sm:h-30 w-full sm:w-78 rounded-xl"
+            className="bg-white md:px-8 px-18 py-7 h-28 sm:h-30 w-full sm:w-78 rounded-xl"
           />
           <img 
             src="/images/guesty.png" 
             alt="Guesty" 
-            className="bg-white md:px-8 px-18 py-6 h-28 sm:h-30 w-full sm:w-78 rounded-xl"
+            className="bg-white md:px-8 px-18 py-5 h-28 sm:h-30 w-full sm:w-78 rounded-xl"
           />
           <img 
             src="/images/Lodgify.png" 
             alt="Lodgify" 
-            className="bg-white md:px-8 px-18 py-6 h-28 sm:h-30 w-full sm:w-78 rounded-xl"
+            className="bg-white md:px-8 px-18 py-7 h-28 sm:h-30 w-full sm:w-78 rounded-xl"
           />
         </div>
       </div>
