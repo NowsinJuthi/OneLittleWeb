@@ -5,20 +5,21 @@ import { IoMdArrowForward } from "react-icons/io";
 
 const Sliderpage = () => {
   return (
-    <section className="relative overflow-hidden h-[420px] sm:h-[450px] md:h-[480.5px]">
-
-      <div className="bg-gradient-to-b from-text/12 to-white h-10 sm:h-12"/>
+    <section className="relative h-[420px] sm:h-[450px] md:h-[480.5px]">
+      <div className="bg-gradient-to-b from-text/12 to-white h-10 sm:h-12" />
 
       {/* floating icons */}
       <img
         src="/images/airbnb.png"
-        className="absolute z-10 top-[15%] left-[18%] w-10 sm:w-12 md:w-16 rotate-[-2deg]"
+        className="absolute z-10 top-[15%] md:left-[18%] w-10 sm:w-12 md:w-16 rotate-[-2deg]"
       />
 
-      <img
-        src="/images/booking.png"
-        className="absolute z-10 top-[18%] right-[20%] w-10 sm:w-12 md:w-16 rotate-[1deg]"
-      />
+      <div className="relative">
+        <img
+          src="/images/booking.png"
+          className="absolute z-10 top-7 left-[87%] sm:-left-[70%] md:left-[75%] w-10 sm:w-12 md:w-16 rotate-[1deg]"
+        />
+      </div>
 
       <img
         src="/images/stripe.png"
@@ -27,7 +28,7 @@ const Sliderpage = () => {
 
       <img
         src="/images/tripadvisor.png"
-        className="absolute z-10 bottom-[18%] right-[19%] w-12 sm:w-16 md:w-20 rotate-[30deg]"
+        className="absolute z-10 bottom-[8%] md:bottom-[18%]  right-[19%] w-12 sm:w-16 md:w-20 rotate-[30deg]"
       />
 
       {/* grid background */}
@@ -44,9 +45,10 @@ const Sliderpage = () => {
         </h2>
 
         <p className="text-black mt-4 sm:mt-6 text-[12px] sm:text-[13px] md:text-[14px] font-medium">
-          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod 
-          tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,
-          quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. 
+          Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
+          eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad
+          minim veniam, quis nostrud exercitation ullamco laboris nisi ut
+          aliquip ex ea commodo consequat.
         </p>
 
         {/* buttons */}
@@ -63,13 +65,13 @@ const Sliderpage = () => {
       </div>
 
       {/* small dots */}
-      <div className="absolute top-[20%] left-[6%] w-[10px] sm:w-[13px] h-[10px] sm:h-[13px] bg-[#635BFF] rounded-full" />
-      <div className="absolute top-[55%] left-[12%] w-[10px] sm:w-[13px] h-[10px] sm:h-[13px] bg-[#FF5A5F] rounded-full" />
-      <div className="absolute top-[85%] left-[6%] w-[5px] sm:w-[7px] h-[5px] sm:h-[7px] bg-[#FFEC5A] rounded-full" />
-      <div className="absolute top-[12%] right-[50%] w-[12px] sm:w-[15px] h-[12px] sm:h-[15px] bg-[#34E0A1] rounded-full" />
-      <div className="absolute bottom-[5%] left-[50%] w-[10px] sm:w-[13px] h-[10px] sm:h-[13px] shadow-inner bg-[#5AF9FF] rounded-full" />
-      <div className="absolute top-[35%] right-[15%] w-[10px] sm:w-[13px] h-[10px] sm:h-[13px] bg-[#FFEC5A] rounded-full" />
-      <div className="absolute bottom-[20%] right-[9%] w-[5px] sm:w-[7px] h-[5px] sm:h-[7px] bg-[#0C3B7C] rounded-full" />
+      <div className="absolute top-[20%] left-[4%] w-[10px] sm:w-[13px] h-[10px] sm:h-[13px] bg-[#635BFF] shadow-[inset_0px_-2px_6.3px_0px_rgba(0,0,0,0.25)] rounded-full" />
+      <div className="absolute top-[55%] left-[11%] w-[10px] sm:w-[13px] h-[10px] sm:h-[13px] bg-[#FF5A5F] shadow-[inset_0_-2px_6.3px_0_rgba(0,0,0,0.25)] rounded-full" />
+      <div className="absolute top-[85%] left-[5%] w-[5px] sm:w-[7px] h-[5px] sm:h-[7px] bg-[#FFEC5A] shadow-[inset_0_-2px_6.3px_0_rgba(0,0,0,0.25)] rounded-full" />
+      <div className="absolute top-[12%] right-[50%] w-[12px] sm:w-[15px] h-[12px] sm:h-[15px] bg-[#34E0A1] shadow-[inset_0_-2px_6.3px_0_rgba(0,0,0,0.25)] rounded-full" />
+      <div className="absolute bottom-[4%] left-[50%] w-[10px] sm:w-[13px] h-[10px] sm:h-[13px] bg-[#5AF9FF] shadow-[inset_0_-2px_6.3px_0_rgba(0,0,0,0.25)] rounded-full" />
+      <div className="absolute top-[33%] right-[16%] w-[10px] sm:w-[13px] h-[10px] sm:h-[13px] bg-[#FFEC5A] shadow-[inset_0_-2px_6.3px_0_rgba(0,0,0,0.25)] rounded-full" />
+      <div className="absolute bottom-[20%] right-[9%] w-[5px] sm:w-[7px] h-[5px] sm:h-[7px] bg-[#0C3B7C] shadow-[inset_0_-2px_6.3px_0_rgba(0,0,0,0.25)] rounded-full" />
     </section>
   );
 };

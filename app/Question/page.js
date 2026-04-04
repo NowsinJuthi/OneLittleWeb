@@ -15,7 +15,7 @@ const Questionpage = () => {
         </p>
 
         {/* FAQ List */}
-        <div className="divide-y divide-[#BF214A]/28 pt-10 md:pt-14 space-y-5">
+        <div className="divide-y divide-[#BF214A]/28 pt-10 md:pt-14 ">
           {/* Item 1 */}
           <div className="py-5">
             <div className="flex justify-between items-start gap-4">
@@ -28,7 +28,7 @@ const Questionpage = () => {
               />
             </div>
 
-            <p className="text-[12px] sm:text-[14px] md:text-[16px] text-[#606060] leading-[20px] sm:leading-[24px] md:leading-[28px] pt-2">
+            <p className="md:w-180 text-[12px] sm:text-[14px] md:text-[16px] text-[#606060] leading-[20px] sm:leading-[24px] md:leading-[28px] pt-2">
               Yes, you can try us for free for 30 days. If you want, we’ll
               provide you with a free, personalized 30-minute onboarding call to
               get you up and running as soon as possible.
@@ -45,7 +45,7 @@ const Questionpage = () => {
           ].map((question, index) => (
             <div
               key={index}
-              className="py-5 flex justify-between items-center gap-4"
+              className="py-7 flex justify-between "
             >
               <span className="text-black font-bold text-[14px] sm:text-[16px] md:text-[18px]">
                 {question}

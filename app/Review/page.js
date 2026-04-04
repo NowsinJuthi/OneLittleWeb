@@ -18,7 +18,8 @@ const Reviewpage = () => {
       {/* CARDS */}
       <div className="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 justify-center">
         {/* Card 1 */}
-        <div className="w-full bg-[#F6F6F6] rounded-r-xl p-6 flex flex-col md:flex-row items-center gap-4 shadow-md relative">
+        <div className="w-full bg-[#F6F6F6] rounded-xl p-6 flex flex-col 
+        md:flex-row items-center gap-4 border border-[#F6F6F6] relative">
           <img
             className="rounded-full h-24 w-24 object-cover"
             src="/images/jenny.png"
@@ -62,7 +63,8 @@ const Reviewpage = () => {
         </div>
 
         {/* Card 3 */}
-        <div className="w-full bg-[#F6F6F6] rounded-2xl p-6 flex flex-col md:flex-row items-center gap-4 shadow-md">
+        <div className="w-full bg-[#F6F6F6] border border-[#F6F6F6] rounded-2xl p-6 flex
+         flex-col md:flex-row items-center gap-4 ">
           <img
             className="rounded-full h-24 w-24 object-cover"
             src="/images/robert.png"
