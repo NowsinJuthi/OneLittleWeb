@@ -3,29 +3,30 @@ import { RiStarSFill } from "react-icons/ri";
 
 const Reviewpage = () => {
   return (
-    <div className="main">
-      <h1 className="font-bold text-3xl text-center">
+    <div className="main px-4 sm:px-6 md:px-10 py-10">
+      {/* HEADER */}
+      <h1 className="font-bold text-[28px] sm:text-[32px] md:text-[36px] text-center">
         Check Our Clients <span className="text-text">Review</span>
       </h1>
-      <p className="mt-3 text-center text-gray-600 max-w-3xl mx-auto">
+      <p className="mt-3 text-center text-black text-[12px] sm:text-[14px] md:text-[16px] font-medium px-4 sm:px-20 md:px-40 lg:px-130">
         Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod
         tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim
         veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
         commodo consequat.
       </p>
 
-      <div className="mt-12 flex flex-col md:flex-row gap-8">
+      {/* CARDS */}
+      <div className="mt-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 justify-center">
         {/* Card 1 */}
-        {/* Card 1 */}
-        <div className="w-[550px] bg-[#F6F6F6] rounded-2xl p-6 flex flex-col md:flex-row items-center gap-4 shadow-md relative">
+        <div className="w-full bg-[#F6F6F6] rounded-r-xl p-6 flex flex-col md:flex-row items-center gap-4 shadow-md relative">
           <img
-            className="rounded-full h-24 w-24 -ml-16 md:-ml-14 object-cover"
+            className="rounded-full h-24 w-24 object-cover"
             src="/images/jenny.png"
-            alt=""
+            alt="Jenny Wilson"
           />
           <div className="flex-1">
             <h2 className="font-semibold text-lg">Jenny Wilson</h2>
-            <p className="text-gray-600 text-sm mt-2 w-75">
+            <p className="text-black text-[14px] font-medium mt-2">
               Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
               eiusmod tempor incididunt ut labore et dolore magna aliqua.
             </p>
@@ -39,15 +40,15 @@ const Reviewpage = () => {
         </div>
 
         {/* Card 2 */}
-        <div className="w-[550px] bg-white shadow-[0px_4px_77.4px_0px_#88888869] rounded-2xl p-6 flex flex-col md:flex-row items-center gap-4">
+        <div className="w-full bg-white shadow-[0px_4px_77.4px_0px_#88888869] rounded-2xl p-6 flex flex-col md:flex-row items-center gap-4">
           <img
             className="rounded-full h-24 w-24 object-cover"
             src="/images/esther.png"
-            alt=""
+            alt="Esther Howard"
           />
           <div>
-            <h2 className="font-semibold text-lg">Jenny Wilson</h2>
-            <p className="text-gray-600 text-sm mt-2">
+            <h2 className="font-semibold text-lg">Esther Howard</h2>
+            <p className="text-black text-[14px] font-medium mt-2">
               Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
               eiusmod tempor incididunt ut labore et dolore magna aliqua.
             </p>
@@ -61,15 +62,15 @@ const Reviewpage = () => {
         </div>
 
         {/* Card 3 */}
-        <div className="w-[590px] bg-[#F6F6F6] rounded-2xl p-6 flex flex-col md:flex-row items-center gap-4 shadow-md">
+        <div className="w-full bg-[#F6F6F6] rounded-2xl p-6 flex flex-col md:flex-row items-center gap-4 shadow-md">
           <img
             className="rounded-full h-24 w-24 object-cover"
             src="/images/robert.png"
-            alt=""
+            alt="Robert Fox"
           />
           <div>
-            <h2 className="font-semibold text-lg">Jenny Wilson</h2>
-            <p className="text-gray-600 text-sm mt-2">
+            <h2 className="font-semibold text-lg">Robert Fox</h2>
+            <p className="text-black text-[14px] font-medium mt-2">
               Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do
               eiusmod tempor incididunt ut labore et dolore magna aliqua.
             </p>

@@ -12,6 +12,7 @@ import Reviewpage from './Review/page'
 import Questionpage from './Question/page'
 import Footerpage from './Footer/page'
 
+         
 const page = () => {
   return (
     <div>
