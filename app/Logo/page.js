@@ -8,47 +8,47 @@ const Logopage = () => {
           <img 
             src="/images/pricelabs.png" 
             alt="Pricelabs" 
-            className="bg-white px-8 py-6 h-28 sm:h-30 w-full sm:w-78 rounded-xl shadow-[0_4px_30.3px_0_#FF8AA847]"
+            className="bg-white md:px-8 px-18 py-6 h-28 sm:h-30 w-full sm:w-78 rounded-xl shadow-[0_4px_30.3px_0_#FF8AA847]"
           />
           <img 
             src="/images/wheelhouse.png" 
             alt="Wheelhouse" 
-            className="bg-white px-8 py-10 h-28 sm:h-30 w-full sm:w-78 rounded-xl"
+            className="bg-white md:px-8 px-18 py-10 h-28 sm:h-30 w-full sm:w-78 rounded-xl"
           />
           <img 
             src="/images/beyondo.png" 
             alt="Beyondo" 
-            className="bg-white px-8 py-6 h-28 sm:h-30 w-full sm:w-78 rounded-xl"
+            className="bg-white md:px-8 px-18 py-6 h-28 sm:h-30 w-full sm:w-78 rounded-xl"
           />
           <img 
             src="/images/hostfully.png" 
             alt="Hostfully" 
-            className="bg-white px-8 py-6 h-28 sm:h-30 w-full sm:w-78 rounded-xl"
+            className="bg-white md:px-8 px-18 py-6 h-28 sm:h-30 w-full sm:w-78 rounded-xl"
           />
           <img 
             src="/images/guesty.png" 
             alt="Guesty" 
-            className="bg-white px-8 py-6 h-28 sm:h-30 w-full sm:w-78 rounded-xl"
+            className="bg-white md:px-8 px-18 py-6 h-28 sm:h-30 w-full sm:w-78 rounded-xl"
           />
           <img 
             src="/images/Lodgify.png" 
             alt="Lodgify" 
-            className="bg-white px-8 py-6 h-28 sm:h-30 w-full sm:w-78 rounded-xl"
+            className="bg-white md:px-8 px-18 py-6 h-28 sm:h-30 w-full sm:w-78 rounded-xl"
           />
           <img 
             src="/images/hostfully.png" 
             alt="Hostfully" 
-            className="bg-white px-8 py-6 h-28 sm:h-30 w-full sm:w-78 rounded-xl"
+            className="bg-white md:px-8 px-18 py-6 h-28 sm:h-30 w-full sm:w-78 rounded-xl"
           />
           <img 
             src="/images/guesty.png" 
             alt="Guesty" 
-            className="bg-white px-8 py-6 h-28 sm:h-30 w-full sm:w-78 rounded-xl"
+            className="bg-white md:px-8 px-18 py-6 h-28 sm:h-30 w-full sm:w-78 rounded-xl"
           />
           <img 
             src="/images/Lodgify.png" 
             alt="Lodgify" 
-            className="bg-white px-8 py-6 h-28 sm:h-30 w-full sm:w-78 rounded-xl"
+            className="bg-white md:px-8 px-18 py-6 h-28 sm:h-30 w-full sm:w-78 rounded-xl"
           />
         </div>
       </div>
