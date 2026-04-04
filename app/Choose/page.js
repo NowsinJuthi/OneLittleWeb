@@ -6,7 +6,7 @@ import { RiStarSFill } from "react-icons/ri";
 
 const Choosepage = () => {
   return (
-    <section className="max-w-7xl mx-auto px-4 sm:px-6 md:px-12 py-16">
+    <section className="max-w-7xl mx-auto px-4 sm:px-6 md:px-12">
       <div className="relative bg-[#FDEBF0] rounded-[33px] border border-[#F8BECD]
        p-6 sm:p-8 md:p-14 flex flex-col md:flex-row items-center
         gap-8 sm:gap-10 md:gap-12 overflow-hidden">

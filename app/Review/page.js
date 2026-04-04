@@ -3,7 +3,7 @@ import { RiStarSFill } from "react-icons/ri";
 
 const Reviewpage = () => {
   return (
-    <div className="main px-4 sm:px-6 md:px-10 py-10">
+    <div className="main px-4 sm:px-6 md:px-10 p-20">
       {/* HEADER */}
       <h1 className="font-bold text-[28px] sm:text-[32px] md:text-[36px] text-center">
         Check Our Clients <span className="text-text">Review</span>
